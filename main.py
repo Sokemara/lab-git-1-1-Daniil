@@ -8,3 +8,9 @@ print(f"Привет от студента {name}!")
 
 git add main.py
 git commit -m "Коммит 2: Добавил переменную name"
+
+# Коммит 4
+def sum_numbers(a, b):
+    return a + b
+
+print("Сумма 10 + 15 =", sum_numbers(10, 15))
