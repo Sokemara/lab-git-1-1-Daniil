@@ -14,3 +14,7 @@ def sum_numbers(a, b):
     return a + b
 
 print("Сумма 10 + 15 =", sum_numbers(10, 15))
+
+# Коммит 5
+if name == "__main__":
+    print("Программа запущена как основная")
